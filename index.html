@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe Coding Platform</title>
+<style>
+:root{--bg:#100f13;--panel:#181720;--ink:#f6f0f8;--muted:#beb6c8;--line:#352f42;--a:#ffcc66;--b:#65dbc3;--c:#91a7ff}*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Trebuchet MS,Verdana,sans-serif;background:radial-gradient(circle at 18% 12%,rgba(255,204,102,.2),transparent 28%),radial-gradient(circle at 84% 14%,rgba(101,219,195,.16),transparent 30%),linear-gradient(145deg,#100f13,#181720 62%,#121821);color:var(--ink)}main{width:min(1120px,calc(100vw - 32px));margin:auto;padding:48px 0}.kicker{color:var(--a);font-weight:800;text-transform:uppercase;font-size:12px;letter-spacing:.12em}h1{font-size:clamp(40px,8vw,88px);line-height:.9;margin:0;letter-spacing:0}.lede{font-size:20px;line-height:1.55;color:#efe8f4;max-width:820px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}.btn{border:1px solid var(--line);border-radius:8px;padding:12px 16px;color:var(--ink);background:#242131;text-decoration:none;font-weight:800}.btn.primary{background:var(--a);color:#1c1304}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card,.panel{border:1px solid var(--line);border-radius:8px;background:rgba(24,23,32,.88);padding:20px}.card h2,.panel h2{margin:0 0 10px;font-size:18px}.card p,.panel p{color:var(--muted);line-height:1.55}.console{background:#0b0a10;border:1px solid var(--line);border-radius:8px;padding:16px;color:#d7fff7;white-space:pre-wrap;overflow:auto}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.flow div{border:1px solid var(--line);border-radius:8px;padding:12px;background:#11131d;color:#e8e3f0}@media(max-width:760px){main{padding:28px 0}.grid,.flow{grid-template-columns:1fr}.lede{font-size:17px}}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">DaCameraGirl / vibe-coding-platform</p>
+<h1>Vibe Coding Platform</h1>
+<p class="lede">An end-to-end AI coding platform where prompts generate full-stack applications in a sandboxed environment with live preview, file explorer, and command logs.</p>
+<div class="actions"><a class="btn primary" href="https://github.com/DaCameraGirl/vibe-coding-platform">Open source</a><a class="btn" href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FDaCameraGirl%2Fvibe-coding-platform">Deploy on Vercel</a></div>
+<section class="grid"><article class="card"><h2>AI Generation</h2><p>Supports prompt-driven app creation with multi-model routing through an AI gateway.</p></article><article class="card"><h2>Sandboxed Builds</h2><p>Runs generated code in an isolated environment with logs and preview feedback.</p></article><article class="card"><h2>Developer Surface</h2><p>Includes file browsing, command output, live preview, and deploy-oriented workflows.</p></article></section>
+<section class="panel"><h2>Platform Flow</h2><div class="flow"><div>Prompt</div><div>Generate</div><div>Preview</div><div>Deploy</div></div><div class="console">pnpm install
+pnpm dev
+
+# open http://localhost:3000</div></section>
+</main>
+</body>
+</html>
