@@ -47,3 +47,18 @@ Click the deploy button above or run:
 ```bash
 vc deploy
 ```
+
+# vibe-coding-platform
+
+A public project by DaCameraGirl.
+
+## Live demo
+
+https://vibe-coding-platform-seven-murex-42.vercel.app
+
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
